@@ -71,6 +71,10 @@ impl OscTime {
     const ONE_OVER_TWO_POW_32: f64 = 1.0 / OscTime::TWO_POW_32;
     const NANOS_PER_SECOND: f64 = 1.0e9;
     const SECONDS_PER_NANO: f64 = 1.0 / OscTime::NANOS_PER_SECOND;
+    pub const IMMEDIATE: Self = Self {
+        seconds: 0,
+        fractional: 1,
+    };
 }
 
 #[cfg(feature = "std")]
